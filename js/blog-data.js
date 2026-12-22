@@ -421,7 +421,10 @@ const BLOG_DATA = {
       <p>By treating your overall wellness with the same dedication as your skincare routine, you actively partner with your body to achieve faster, cleaner tattoo removal results.</p>
     `
   },
-    // Blog 13
+
+
+  
+  // Blog 13
   "skin-types": {
     title: "How Skin Type Influences Your Laser Tattoo Removal Journey",
     category: "Removal",
@@ -442,14 +445,99 @@ const BLOG_DATA = {
         <li><strong>Darker Skin Tones:</strong> Greater care is needed to minimize the risk of hyperpigmentation, hypopigmentation, and burns. Longer wavelengths, such as 1064 nm, may be appropriate for dark ink, depending on the individual assessment.</li>
       </ul>
 
-      <div class="row my-4">
-        <div class="col-12">
+      <div class="row my-4 align-items-center">
+        <div class="col-md-6">
+          <h4>Factors That Influence Skin Response</h4>
+          <ul>
+            <li><strong>Melanin Levels:</strong> Natural skin pigmentation can influence how the skin responds to laser energy.</li>
+            <li><strong>Skin Sensitivity:</strong> Sensitive skin may require additional precautions and careful treatment settings.</li>
+            <li><strong>Previous Skin Conditions:</strong> Existing scars, pigmentation issues, or healing concerns should be discussed before treatment.</li>
+            <li><strong>Ink Characteristics:</strong> Different ink colors, depths, and densities require different treatment approaches.</li>
+          </ul>
+        </div>
+        <div class="col-md-6 text-center">
           <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
             <h5 class="text-gold mb-2">Important Skin Safety Insight</h5>
             <p class="small mb-0 text-secondary">No single laser setting is suitable for everyone. A personalized assessment and, when indicated, a test spot can help a qualified practitioner evaluate how your skin responds.</p>
           </div>
         </div>
       </div>
+
+      <h3>Choosing the Right Laser Technology</h3>
+      <p>Laser wavelength selection is an important part of safe tattoo removal. For example, 1064 nm wavelengths are commonly used to target black and dark pigments and may be suitable for darker skin tones when appropriately selected. Other wavelengths may be needed for red, green, or blue pigments.</p>
+      <p>The practitioner should consider your skin type and tattoo characteristics before choosing the laser and treatment settings.</p>
+
+      <h3>How to Prepare Your Skin Before Treatment</h3>
+      <ol>
+        <li>Avoid tanning and excessive sun exposure before your appointment.</li>
+        <li>Keep your skin clean and maintain a gentle skincare routine.</li>
+        <li>Inform your practitioner about medications, allergies, and previous skin reactions.</li>
+        <li>Discuss any existing skin irritation or pigmentation concerns.</li>
+        <li>Follow the preparation instructions provided by your practitioner.</li>
+      </ol>
+
+      <h3>Aftercare Tips for Different Skin Types</h3>
+      <p>After laser treatment, your skin may experience temporary redness, swelling, tenderness, or blistering. Follow your practitioner's aftercare instructions carefully.</p>
+      <ul>
+        <li>Keep the treated area clean and protected.</li>
+        <li>Avoid picking or scratching the treated skin.</li>
+        <li>Protect healed skin from direct sunlight.</li>
+        <li>Avoid irritating skincare products until the skin has recovered.</li>
+        <li>Contact your practitioner if you notice unusual or worsening symptoms.</li>
+      </ul>
+
+      <h3>Why Professional Assessment Matters</h3>
+      <p>Before treatment, ask your practitioner to explain the recommended laser, expected fading, possible side effects, session intervals, and aftercare requirements. Results vary, and complete removal cannot always be guaranteed.</p>
+
+      <p>At ZOE Tattoo Removal Studio, a personalized consultation can help you understand the factors affecting your tattoo and discuss a treatment plan suited to your skin and goals.</p>
+    `
+  },
+
+  "tattoo-placement-guide": {
+    title: "The Ultimate Tattoo Placement & Pain Scale Guide: How to Choose the Perfect Spot",
+    category: "Tattoos",
+    date: "October 20, 2026",
+    readTime: "8 min read",
+    image: "images/blog-tattoo-placement.jpg",
+    content: `
+      <p class="lead">Choosing where to get tattooed is just as important as choosing the design itself. Your tattoo's placement dictates how it flows with your natural musculature, how much discomfort you will feel during the session, and how gracefully the artwork will hold its sharpness over decades.</p>
+      
+      <h3>The Biological Pain Map: Understanding Nerve Density & Bone Proximity</h3>
+      <p>Pain perception is personal, but human anatomy follows universal rules. Areas with thick skin, higher subcutaneous fat, and fewer sensory nerve endings are remarkably comfortable, while areas with thin skin directly overlying bone or clusters of nerve bundles produce a sharper, more intense sensation.</p>
+      
+      <div class="row my-4 align-items-center">
+        <div class="col-md-6">
+          <h4>Low-to-Moderate Sensitivity Zones</h4>
+          <ul>
+            <li><strong>Outer Forearms & Biceps:</strong> Thick skin and dense muscle tissue make these the gold standard for comfortable first tattoos.</li>
+            <li><strong>Outer Thighs & Calves:</strong> Excellent fleshy real estate with plenty of cushion, ideal for medium-to-large pieces.</li>
+            <li><strong>Upper Back & Shoulders:</strong> Sturdy skin with moderate sensitivity, great for expansive decorative work.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h4>High Sensitivity Zones</h4>
+          <ul>
+            <li><strong>Ribs, Sternum & Spine:</strong> Ultra-thin skin with vibrating bone resonance and intense sensory nerve endings.</li>
+            <li><strong>Fingers, Palms & Wrists:</strong> Loaded with nerve receptors for tactile touch; prone to higher friction and faster ink fallout.</li>
+            <li><strong>Ankles, Feet & Shins:</strong> Direct bone proximity with virtually zero adipose padding.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row my-4">
+        <div class="col-12">
+          <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
+
+            <h5 class="text-gold mb-2">Important Skin Safety Insight</h5>
+            <p class="small mb-0 text-secondary">No single laser setting is suitable for everyone. A personalized assessment and, when indicated, a test spot can help a qualified practitioner evaluate how your skin responds.</p>
+
+            <h5 class="text-gold mb-2">Pro Placement Tip</h5>
+            <p class="small mb-0 text-secondary">Always inspect your tattoo stencil in a relaxed standing posture in front of a full-length mirror. Twisting or flexing will distort the design; real-life body movement should always dictate the natural flow and alignment of your tattoo.</p>
+
+          </div>
+        </div>
+      </div>
+
 
       <h3>Other Factors That Influence Results</h3>
       <ul>
@@ -469,45 +557,85 @@ const BLOG_DATA = {
 
   // Blog 14
   "session-spacing": {
-    title: "How Long Should You Wait Between Tattoo Removal Sessions?",
-    category: "Aftercare",
-    date: "September 14, 2026",
-    readTime: "6 min read",
-    image: "images/blog14.png",
+  title: "How Long Should You Wait Between Tattoo Removal Sessions?",
+  category: "Aftercare",
+  date: "September 14, 2026",
+  readTime: "6 min read",
+  image: "images/blog14.png",
+  content: `
+    <p class="lead">When you want an unwanted tattoo removed, it can be tempting to schedule laser sessions as frequently as possible. However, tattoo removal depends on both skin healing and your body's gradual processing of fragmented ink. Giving your skin enough time between treatments is an important part of the journey.</p>
+
+    <h3>Why Sessions Need to Be Spaced Apart</h3>
+    <p>Laser energy breaks tattoo pigment into smaller particles. Your immune system helps process these particles over time, while the treated skin recovers from the procedure.</p>
+    <p>Scheduling another session before the skin has adequately healed may increase the risk of irritation, pigment changes, burns, or scarring. Treating more frequently does not automatically produce faster clearance.</p>
+
+    <h3>What Is the Typical Waiting Period?</h3>
+    <p>Many tattoo-removal treatment plans use intervals of approximately 6 to 8 weeks or longer. Some tattoos and skin types need additional recovery time, so your practitioner should recommend the interval based on your individual response.</p>
+
+    <ul>
+      <li><strong>First Few Days:</strong> Redness, swelling, tenderness, and sometimes blistering may occur.</li>
+      <li><strong>Following Weeks:</strong> The treated area gradually heals, while the body continues processing fragmented pigment.</li>
+      <li><strong>Before Your Next Session:</strong> Your practitioner should check the skin's condition and assess how much fading has occurred.</li>
+    </ul>
+
+    <h3>What Influences Session Timing?</h3>
+    <ul>
+      <li>Tattoo size and ink density.</li>
+      <li>Ink colours and depth.</li>
+      <li>Laser type and treatment settings.</li>
+      <li>Skin tone and sensitivity.</li>
+      <li>Healing speed and previous reactions.</li>
+    </ul>
+
+    <h3>Signs You May Need More Recovery Time</h3>
+    <p>Persistent redness, open skin, increasing discomfort, or blisters that have not healed are reasons to postpone treatment and seek professional guidance. Increasing pain, spreading redness, pus, or fever may indicate an infection and require prompt medical attention.</p>
+
+    <h3>How to Support Healing Between Sessions</h3>
+    <ol>
+      <li>Follow the aftercare instructions provided by your practitioner.</li>
+      <li>Keep the treated area clean and avoid picking scabs or popping blisters.</li>
+      <li>Protect the area from excessive sun exposure.</li>
+      <li>Maintain normal hydration and healthy daily habits.</li>
+      <li>Attend follow-up appointments so your progress can be assessed.</li>
+    </ol>
+
+    <p>At ZOE Tattoo Removal Studio, your treatment schedule should be based on your tattoo, skin response, and healing progress—not simply on how quickly you want the process to finish.</p>
+  `
+},
+  "laser-fading-coverup": {
+    title: "Tattoo Fading for Cover-Ups: Why You Rarely Need 100% Laser Removal",
+    category: "Removal",
+    date: "October 28, 2026",
+    readTime: "7 min read",
+    image: "images/blog-laser-fading-coverup.jpg",
     content: `
-      <p class="lead">When you want an unwanted tattoo removed, it can be tempting to schedule laser sessions as frequently as possible. However, tattoo removal depends on both skin healing and your body's gradual processing of fragmented ink. Giving your skin enough time between treatments is an important part of the journey.</p>
-
-      <h3>Why Sessions Need to Be Spaced Apart</h3>
-      <p>Laser energy breaks tattoo pigment into smaller particles. Your immune system helps process these particles over time, while the treated skin recovers from the procedure.</p>
-      <p>Scheduling another session before the skin has adequately healed may increase the risk of irritation, pigment changes, burns, or scarring. Treating more frequently does not automatically produce faster clearance.</p>
-
-      <h3>What Is the Typical Waiting Period?</h3>
-      <p>Many tattoo-removal treatment plans use intervals of approximately 6 to 8 weeks or longer. Some tattoos and skin types need additional recovery time, so your practitioner should recommend the interval based on your individual response.</p>
-
-      <ul>
-        <li><strong>First Few Days:</strong> Redness, swelling, tenderness, and sometimes blistering may occur.</li>
-        <li><strong>Following Weeks:</strong> The treated area gradually heals, while the body continues processing fragmented pigment.</li>
-        <li><strong>Before Your Next Session:</strong> Your practitioner should check the skin's condition and assess how much fading has occurred.</li>
-      </ul>
+      <p class="lead">If you have a tattoo you've outgrown or fallen out of love with, you don't necessarily have to choose between a bare skin journey and an oversized, pitch-black cover-up. By combining selective laser fading with modern tattoo artistry, you can wipe the slate just enough to unlock total creative freedom.</p>
+      
+      <h3>The Trap of Traditional Dark Cover-Ups</h3>
+      <p>Covering up an old tattoo without laser prep forces the tattoo artist into a tight anatomical corner. Tattoo ink is not opaque white-out—it is translucent pigment layered into the dermal matrix. When fresh ink is deposited over existing dark ink, the old lines will eventually show through unless buried beneath heavy black shading or extremely dense dark blues and purples.</p>
+      <p>This is why old-fashioned cover-ups often end up twice the size of the original tattoo, dominated by giant black panthers, solid tribal blocks, or muddy dark florals that clients frequently end up regretting even more.</p>
 
       <div class="row my-4 align-items-center">
         <div class="col-md-6">
-          <h4>What Influences Session Timing?</h4>
+          <h4>The Power of "Lightening Sessions"</h4>
           <ul>
-            <li>Tattoo size and ink density.</li>
-            <li>Ink colors and depth.</li>
-            <li>Laser type and treatment settings.</li>
-            <li>Skin tone and sensitivity.</li>
-            <li>Healing speed and previous reactions.</li>
+            <li><strong>Just 2 to 4 Sessions:</strong> While complete skin clearance can take 8 to 12 sessions, lightening an old tattoo by 50% to 70% typically requires only a few targeted picosecond treatments.</li>
+            <li><strong>Broad Color Palette:</strong> Once dark black borders and heavy shading are broken down, your tattoo artist can use pastel shades, vibrant reds, warm browns, and open skin negative space.</li>
+            <li><strong>Zero Compromised Composition:</strong> Your artist can design the exact artwork you dream of, rather than bending their composition just to disguise old ink.</li>
           </ul>
         </div>
         <div class="col-md-6 text-center">
           <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
             <h5 class="text-gold mb-2">Remember</h5>
             <p class="small mb-0 text-secondary">The calendar alone does not determine readiness. The treated skin should be adequately healed, and the next appointment should follow your practitioner's advice.</p>
+
+            <h5 class="text-gold mb-2">The Golden Rest Period</h5>
+            <p class="small mb-0 text-secondary">After your final laser fading session, wait at least 8 to 12 weeks before tattooing over the area. This allows the dermal tissue to fully regenerate and gives your immune system ample time to sweep away deep shattered ink nanoparticles.</p>
+
           </div>
         </div>
       </div>
+
 
       <h3>Signs You May Need More Recovery Time</h3>
       <p>Persistent redness, open skin, increasing discomfort, or blisters that have not healed are reasons to postpone treatment and seek professional guidance. Increasing pain, spreading redness, pus, or fever may indicate an infection and require prompt medical attention.</p>
@@ -625,58 +753,101 @@ const BLOG_DATA = {
 
   // Blog 17
   "sun-protection": {
-    title: "Sun Exposure and Tattoo Removal: Protecting Your Skin Between Sessions",
-    category: "Aftercare",
-    date: "July 30, 2026",
-    readTime: "6 min read",
-    image: "images/blog17.jpeg",
-    content: `
-      <p class="lead">Sun protection is an important part of caring for your skin during laser tattoo removal. Tanning, sunburn, and excessive ultraviolet exposure can affect skin pigmentation and may increase treatment risks. A consistent protection routine helps keep your skin in better condition throughout your removal journey.</p>
+  title: "Sun Exposure and Tattoo Removal: Protecting Your Skin Between Sessions",
+  category: "Aftercare",
+  date: "July 30, 2026",
+  readTime: "6 min read",
+  image: "images/blog17.jpeg",
+  content: `
+    <p class="lead">Sun protection is an important part of caring for your skin during laser tattoo removal. Tanning, sunburn, and excessive ultraviolet exposure can affect skin pigmentation and may increase treatment risks. A consistent protection routine helps keep your skin in better condition throughout your removal journey.</p>
 
-      <h3>Why Sun Exposure Matters</h3>
-      <p>Laser tattoo removal targets pigment in the skin. When your skin has recently tanned, increased melanin may compete with the tattoo pigment for laser energy. This can increase the risk of burns and unwanted changes in skin color.</p>
-      <p>Sunburn also leaves skin inflamed and more sensitive. Your practitioner may need to postpone treatment until the skin has recovered.</p>
+    <h3>Why Sun Exposure Matters</h3>
+    <p>Laser tattoo removal targets pigment in the skin. When your skin has recently tanned, increased melanin may compete with the tattoo pigment for laser energy. This can increase the risk of burns and unwanted changes in skin colour.</p>
+    <p>Sunburn also leaves skin inflamed and more sensitive. Your practitioner may need to postpone treatment until the skin has recovered.</p>
 
-      <h3>How to Protect Your Skin Before Treatment</h3>
-      <ul>
-        <li><strong>Avoid Intentional Tanning:</strong> Do not use tanning beds or deliberately tan the area scheduled for treatment.</li>
-        <li><strong>Use Shade:</strong> Reduce direct exposure during periods of strong sunlight.</li>
-        <li><strong>Wear Protective Clothing:</strong> Cover the tattoo area with lightweight clothing where practical.</li>
-        <li><strong>Plan Ahead:</strong> Tell your practitioner about recent tanning or sunburn before your appointment.</li>
-      </ul>
+    <h3>How to Protect Your Skin Before Treatment</h3>
+    <ul>
+      <li><strong>Avoid Intentional Tanning:</strong> Do not use tanning beds or deliberately tan the area scheduled for treatment.</li>
+      <li><strong>Use Shade:</strong> Reduce direct exposure during periods of strong sunlight.</li>
+      <li><strong>Wear Protective Clothing:</strong> Cover the tattoo area with lightweight clothing where practical.</li>
+      <li><strong>Plan Ahead:</strong> Tell your practitioner about recent tanning or sunburn before your appointment.</li>
+    </ul>
 
-      <div class="row my-4 align-items-center">
-        <div class="col-md-6">
-          <h4>Protecting the Treated Area</h4>
-          <p>Immediately after laser treatment, the skin may be sensitive, swollen, or blistered. Keep the area clean, avoid unnecessary irritation, and follow the wound-care instructions provided by your practitioner.</p>
-        </div>
-        <div class="col-md-6 text-center">
-          <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
-            <h5 class="text-gold mb-2">Important Reminder</h5>
-            <p class="small mb-0 text-secondary">Do not apply sunscreen directly to open, blistered, or broken skin unless your clinician specifically advises it. Use physical coverage and shade while the area heals.</p>
-          </div>
+    <h3>Protecting the Treated Area</h3>
+    <p>Immediately after laser treatment, the skin may be sensitive, swollen, or blistered. Keep the area clean, avoid unnecessary irritation, and follow the wound-care instructions provided by your practitioner.</p>
+
+    <div class="row my-4 align-items-center">
+      <div class="col-12 text-center">
+        <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
+          <h5 class="text-gold mb-2">Important Reminder</h5>
+          <p class="small mb-0 text-secondary">Do not apply sunscreen directly to open, blistered, or broken skin unless your clinician specifically advises it. Use physical coverage and shade while the area heals.</p>
         </div>
       </div>
+    </div>
 
-      <h3>When Can You Use Sunscreen?</h3>
-      <p>Once the treated skin has fully healed, use a broad-spectrum sunscreen with SPF 30 or higher on exposed areas. Reapply as directed on the product label, particularly after swimming or sweating. Protective clothing and shade provide additional protection.</p>
+    <h3>When Can You Use Sunscreen?</h3>
+    <p>Once the treated skin has fully healed, use a broad-spectrum sunscreen with SPF 30 or higher on exposed areas. Reapply as directed on the product label, particularly after swimming or sweating. Protective clothing and shade provide additional protection.</p>
 
-      <h3>What If You Get Sunburnt Before a Session?</h3>
-      <p>Contact your practitioner before attending. Do not attempt to treat sunburnt or irritated skin with laser energy. The practitioner can assess the area and advise when it is appropriate to reschedule.</p>
+    <h3>What If You Get Sunburnt Before a Session?</h3>
+    <p>Contact your practitioner before attending. Do not attempt to treat sunburnt or irritated skin with laser energy. The practitioner can assess the area and advise when it is appropriate to reschedule.</p>
 
-      <h3>Building a Consistent Sun-Safety Routine</h3>
-      <ol>
-        <li>Check the local UV forecast before spending extended periods outdoors.</li>
-        <li>Keep the tattoo covered when practical.</li>
-        <li>Apply suitable sunscreen to healed, exposed skin.</li>
-        <li>Follow all post-treatment care instructions.</li>
-        <li>Report unusual redness, persistent irritation, or pigment changes to your practitioner.</li>
-      </ol>
+    <h3>Building a Consistent Sun-Safety Routine</h3>
+    <ol>
+      <li>Check the local UV forecast before spending extended periods outdoors.</li>
+      <li>Keep the tattoo covered when practical.</li>
+      <li>Apply suitable sunscreen to healed, exposed skin.</li>
+      <li>Follow all post-treatment care instructions.</li>
+      <li>Report unusual redness, persistent irritation, or pigment changes to your practitioner.</li>
+    </ol>
 
-      <p>Protecting your skin between sessions is a simple but important part of your overall care plan. At ZOE Tattoo Removal Studio, your practitioner can explain the sun-protection precautions appropriate for your skin and treatment schedule.</p>
-    `
-  },
+    <p>Protecting your skin between sessions is a simple but important part of your overall care plan. At ZOE Tattoo Removal Studio, your practitioner can explain the sun-protection precautions appropriate for your skin and treatment schedule.</p>
+  `
+},
+"curated-ear-piercing-guide": {
+  title: "Curated Ear Piercings & Jewelry Styling: Anatomy, Trends & Aftercare",
+  category: "Piercing",
+  date: "November 4, 2026",
+  readTime: "9 min read",
+  image: "images/blog-curated-piercing.jpg",
+  content: `
+    <p class="lead">Gone are the days of random, mismatched ear piercings done with blunt piercing guns at mall kiosks. Today, body piercing is recognized as a sophisticated branch of personal aesthetics—a form of body curation where fine jewelry and unique ear anatomy merge into wearable luxury art.</p>
 
+    <h3>What Is a Curated Ear Project?</h3>
+    <p>Curated piercing is the intentional, holistic styling of an entire ear. Instead of choosing a piercing in isolation, an experienced piercer assesses the unique curves, cartilage ridges, folds, and proportions of your ear to design a harmonious composition tailored exclusively to you.</p>
+
+    <div class="row my-4 align-items-center">
+      <div class="col-md-6">
+        <h4>Popular Cartilage & Lobe Placements</h4>
+        <ul>
+          <li><strong>Helix & Forward Helix:</strong> Along the delicate outer and upper rim, perfect for dainty rings or gemstone clusters.</li>
+          <li><strong>Conch & Daith:</strong> Centered within the inner shell of the ear, offering striking focal points for ornate clicker rings or sparkling studs.</li>
+          <li><strong>Tragus & Anti-Tragus:</strong> The small flap of cartilage directly in front of the ear canal, subtle yet strikingly sophisticated.</li>
+          <li><strong>Stacked Lobes:</strong> Modernizing traditional lobes with vertical and horizontal paired studs.</li>
+        </ul>
+      </div>
+      <div class="col-md-6 text-center">
+        <div class="p-3 border border-secondary rounded" style="background: rgba(201, 169, 110, 0.05);">
+          <h5 class="text-gold mb-2">Needles vs. Piercing Guns</h5>
+          <p class="small mb-0 text-secondary">Professional piercing should use sterile, single-use equipment and appropriate jewelry. Cartilage piercing requires particular care because of its healing characteristics.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>Why Implant-Grade Titanium Matters</h3>
+    <p>Jewelry material is important when choosing an initial piercing. Implant-grade titanium, such as material meeting ASTM F-136 standards, is commonly used for suitable initial piercing jewelry. Ask your piercer about the material, finish, and jewelry design.</p>
+
+    <h3>The Essential Piercing Healing Protocol</h3>
+    <p>Cartilage piercings can take several months to heal. Follow your professional piercer's aftercare instructions.</p>
+    <ol>
+      <li><strong>Clean with Sterile Saline:</strong> Use sterile saline wound wash as directed and gently pat dry with clean disposable material.</li>
+      <li><strong>Never Twist or Rotate:</strong> Avoid unnecessary movement of the jewelry while the piercing heals.</li>
+      <li><strong>Follow Jewelry Advice:</strong> Ask your piercer when a jewelry downsize is appropriate.</li>
+      <li><strong>Avoid Sleeping on the Piercing:</strong> Reduce pressure and friction on the healing ear.</li>
+    </ol>
+
+    <p>Ready to design your signature ear styling? Book a personalized consultation at ZOE Studio to discuss piercing placement, jewelry, and aftercare.</p>
+  `
+},
   // Blog 18
   "workplace-tattoos": {
     title: "Visible Tattoos at Work: Should You Remove, Cover, or Keep Them?",
@@ -815,44 +986,43 @@ const BLOG_DATA = {
     `
   },
 
-  "tattoo-removal-myths": {
-    title: "7 Common Tattoo Removal Myths You Should Stop Believing",
-    category: "Lifestyle",
-    date: "December 5, 2026",
-    readTime: "5 min read",
-    image: "images/blog21.jpg",
-    content: `
-      <p>There is a lot of confusing information about laser tattoo removal. Let's look at seven common myths and understand the facts before you decide on treatment.</p>
+ "tattoo-removal-myths": {
+  title: "7 Common Tattoo Removal Myths You Should Stop Believing",
+  category: "Lifestyle",
+  date: "December 5, 2026",
+  readTime: "5 min read",
+  image: "images/blog21.jpg",
+  content: `
+    <p>There is a lot of confusing information about laser tattoo removal. Let's look at seven common myths and understand the facts before you decide on treatment.</p>
 
-      <h3>Myth 1: One Session Removes Every Tattoo</h3>
-      <p><strong>Fact:</strong> Multiple sessions are usually needed. The number depends on the tattoo and individual skin response.</p>
+    <h3>Myth 1: One Session Removes Every Tattoo</h3>
+    <p><strong>Fact:</strong> Multiple sessions are usually needed. The number depends on the tattoo and individual skin response.</p>
 
-      <h3>Myth 2: Every Tattoo Can Be Completely Removed</h3>
-      <p><strong>Fact:</strong> Complete removal cannot be guaranteed. Some pigment may remain after treatment.</p>
+    <h3>Myth 2: Every Tattoo Can Be Completely Removed</h3>
+    <p><strong>Fact:</strong> Complete removal cannot be guaranteed. Some pigment may remain after treatment.</p>
 
-      <h3>Myth 3: All Ink Colours Respond the Same Way</h3>
-      <p><strong>Fact:</strong> Different colours can respond differently to laser treatment. A professional assessment helps identify suitable options.</p>
+    <h3>Myth 3: All Ink Colours Respond the Same Way</h3>
+    <p><strong>Fact:</strong> Different colours can respond differently to laser treatment. A professional assessment helps identify suitable options.</p>
 
-      <h3>Myth 4: Old Tattoos Cannot Be Removed</h3>
-      <p><strong>Fact:</strong> Older tattoos can still be assessed for treatment. Their age alone does not determine whether removal is possible.</p>
+    <h3>Myth 4: Old Tattoos Cannot Be Removed</h3>
+    <p><strong>Fact:</strong> Older tattoos can still be assessed for treatment. Their age alone does not determine whether removal is possible.</p>
 
-      <h3>Myth 5: Home Remedies Are Safe</h3>
-      <p><strong>Fact:</strong> Scrubbing or applying harsh chemicals can damage your skin. Always seek professional guidance.</p>
+    <h3>Myth 5: Home Remedies Are Safe</h3>
+    <p><strong>Fact:</strong> Scrubbing or applying harsh chemicals can damage your skin. Always seek professional guidance.</p>
 
-      <h3>Myth 6: Aftercare Is Not Important</h3>
-      <p><strong>Fact:</strong> Following aftercare instructions is an important part of skin recovery. Always follow the advice provided by your treatment professional.</p>
+    <h3>Myth 6: Aftercare Is Not Important</h3>
+    <p><strong>Fact:</strong> Following aftercare instructions is an important part of skin recovery. Always follow the advice provided by your treatment professional.</p>
 
-      <h3>Myth 7: Everyone Gets the Same Results</h3>
-      <p><strong>Fact:</strong> Every tattoo and skin type is different. Results and recovery experiences vary between individuals.</p>
+    <h3>Myth 7: Everyone Gets the Same Results</h3>
+    <p><strong>Fact:</strong> Every tattoo and skin type is different. Results and recovery experiences vary between individuals.</p>
 
-      <h3>What Is the Best Way to Start?</h3>
-      <p>Start with a consultation from a qualified tattoo removal professional. They can examine your tattoo, explain possible outcomes and discuss a suitable treatment plan.</p>
+    <h3>What Is the Best Way to Start?</h3>
+    <p>Start with a consultation from a qualified tattoo removal professional. They can examine your tattoo, explain possible outcomes and discuss a suitable treatment plan.</p>
 
-      <h3>Get Professional Guidance at ZOE</h3>
-      <p>At ZOE Tattoo Removal Studio, we believe in clear information and individual attention. Contact our team to discuss your tattoo removal questions.</p>
+    <h3>Get Professional Guidance at ZOE</h3>
+    <p>At ZOE Tattoo Removal Studio, we believe in clear information and individual attention. Contact our team to discuss your tattoo removal questions.</p>
 
-      <p><strong>Your skin deserves professional care. Avoid unverified home treatments.</strong></p>
-    `
-  }
+    <p><strong>Your skin deserves professional care. Avoid unverified home treatments.</strong></p>
+  `
+},
 };
-
